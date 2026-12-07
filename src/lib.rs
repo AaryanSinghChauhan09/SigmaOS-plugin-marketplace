@@ -122,8 +122,13 @@ impl MarketBackend for HostBackend {
     }
     fn installed_version(&self, id: &str) -> Option<String> {
         // read registry state file
-        let home = std::env::var("HOME").unwrap_or_else(|_| "/tmp".into());
-        let p = PathBuf::from(home).join(".local/share/sigmaos/plugins.json");
+        let home = std::env::var("XDG_DATA_HOME").unwrap_or_else(|_| {
+            format!(
+                "{}/.local/share",
+                std::env::var("HOME").unwrap_or_else(|_| "/tmp".into())
+            )
+        });
+        let p = PathBuf::from(home).join("sigmaos/plugins.json");
         let txt = std::fs::read_to_string(p).ok()?;
         let v: serde_json::Value = serde_json::from_str(&txt).ok()?;
         v.get("plugins")?
@@ -504,7 +509,7 @@ impl SigmaOSPluginMarketplace {
             return PathBuf::from(p);
         }
         PathBuf::from(std::env::var("HOME").unwrap_or_else(|_| "/tmp".into()))
-            .join(".local/share/sigmaos/marketplace.json")
+            .join("sigmaos/marketplace.json")
     }
 }
 
