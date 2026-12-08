@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-plugin-marketplace — plugin store CLI.
 //!
 //! Usage:
