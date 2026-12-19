@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plugin-marketplace-maintenance
-description: Maintain SigmaOS-plugin-marketplace (system): Applet/desklet/extension marketplace
+description: "Maintain SigmaOS-plugin-marketplace (system): Applet/desklet/extension marketplace"
 ---
 
 # SigmaOS-plugin-marketplace Maintenance & Parity Skill
