@@ -1,8 +1,7 @@
 # SigmaOS-plugin-marketplace
 
-Applet/desklet/extension marketplace.
-
-SigmaOS plugin marketplace component for SigmaOS
+Plugin catalog & installer for SigmaOS — browse, fetch, and manage
+applets, desklets, and extensions.
 
 - **Category:** Desktop/UI
 - **Engine:** theme_marketplace
