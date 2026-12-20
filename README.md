@@ -28,8 +28,8 @@ For the complete SigmaOS Wiki catalog, see:
 
 Related SigmaOS **general** repositories:
 
-- [SigmaOS-ISO](../SigmaOS-ISO/README.md) — Build the SigmaOS live ISO from a manifest
-- [SigmaOS-bottles](../SigmaOS-bottles/README.md) — Bottles
-- [SigmaOS-browser](../SigmaOS-browser/README.md) — Browser component for SigmaOS
-- [SigmaOS-build-system](../SigmaOS-build-system/README.md) — GitHub description is a placeholder; component scope remains unclassified.
-- [SigmaOS-config-system](../SigmaOS-config-system/README.md) — SigmaOS declarative configuration system
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — Build the SigmaOS live ISO from a manifest
+- [SigmaOS-bottles](https://github.com/AaryanSinghChauhan09/SigmaOS-bottles) — Bottles
+- [SigmaOS-browser](https://github.com/AaryanSinghChauhan09/SigmaOS-browser) — Browser component for SigmaOS
+- [SigmaOS-build-system](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system) — reproducible package build orchestration (sigma-build: sigpkg/deb/rpm/tarball)
+- [SigmaOS-config-system](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system) — SigmaOS declarative configuration system
