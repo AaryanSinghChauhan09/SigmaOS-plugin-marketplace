@@ -1,5 +1,7 @@
 # SigmaOS-plugin-marketplace
 
+Applet/desklet/extension marketplace.
+
 SigmaOS plugin marketplace component for SigmaOS
 
 - **Category:** Desktop/UI
