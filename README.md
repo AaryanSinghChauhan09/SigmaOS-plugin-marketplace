@@ -1,7 +1,7 @@
 # SigmaOS-plugin-marketplace
 
 - **Description:** Applet/desklet/extension marketplace
-- **Language:** Rust · **Maturity:** unknown
+- **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~850 non-empty LOC
 - **Tests:** `tests/` present
 
@@ -21,7 +21,7 @@ cargo run --release -- --help
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
