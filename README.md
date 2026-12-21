@@ -11,6 +11,19 @@
 usage: sigmaos-market <status|search|browse|info|install|remove|installed|updates|update-all|pin|unpin> [args]
 ```
 
+## Quick start
+
+```sh
+cargo build --release
+cargo run --release -- --help
+# or install: cargo install --path .
+```
+
+## What's next
+
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
