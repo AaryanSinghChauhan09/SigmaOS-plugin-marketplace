@@ -5,5 +5,9 @@ description = "Applet/desklet/extension marketplace"
 contracts = ['plugin-marketplace', 'extension-catalog', 'signature-verification']
 upstream_inspirations = ['https://github.com/linuxmint/cinnamon-spices-applets']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
