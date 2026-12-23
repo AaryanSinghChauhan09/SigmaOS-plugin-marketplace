@@ -1,7 +1,7 @@
 # SigmaOS-plugin-marketplace
 
 - **Description:** Applet/desklet/extension marketplace
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~850 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
