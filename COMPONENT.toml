@@ -2,6 +2,7 @@
 name = "SigmaOS-plugin-marketplace"
 tier = 3
 description = "Applet/desklet/extension marketplace"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['plugin-marketplace', 'extension-catalog', 'signature-verification']
 upstream_inspirations = ['https://github.com/linuxmint/cinnamon-spices-applets']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
